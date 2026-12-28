@@ -2,6 +2,36 @@
 
 Sabse naya version sabse upar.
 
+## Lumen 1.9 · Sahi gaana upar, agla gaana apne aap
+
+**28 Dec 2026 · build 10 · Android 8.0+**
+
+Search aur next up naye sire se bane, YouTube videos dhoondhna aasan hua, aur jo nahi sunna use ab chhupa sakte ho.
+
+### Naya
+- **Naya search**: spelling thodi galat ho tab bhi asli gaana sabse upar. Artist ka naam likho to pehle uske apne gaane, aur "sad punjabi songs" jaisa likho to chune hue hits.
+- **Agla gaana apne aap**: search se gaana chalao, usi bhasha aur mood ke gaane khud line mein lagte hain. Ek hi singer lagataar nahi, gaana dohraya nahi jaata.
+- **YouTube videos aur channels**: bade thumbnail, views, date, sort aur lambai ke filter, aur har channel ka apna page. Lumen video ka audio chalata hai, picture nahi.
+- **Artist ya channel chhupao**: ⋯ menu mein "Don't show this artist". Search, home, next up aur notifications se hat jaata hai; Settings se wapas lao.
+- **Equalizer**: 10 taiyaar sound, extra bass, aur dheemi recording ke liye tez awaaz.
+- **Notifications aapki marzi se**: din mein 1 se 4, 7 tarah ke vishay alag-alag on/off, aur seedha notification se Bajao ya Like.
+- **Data saver**: mobile data par kam quality, Wi-Fi par aapki chuni hui.
+
+### Theek kiya
+- **Settings** naye saaf cards mein. Hindi, bade text aur chhoti screen par bhi theek dikhta hai.
+- Net jaane par gaana ruk kar **net aate hi khud wapas chalta hai**. Pehle net aane ke baad bhi kuch sources thodi der search mein nahi aate the.
+- Koi gaana na chale to Lumen naya link leta hai, phir agla gaana chalata hai, atakta nahi.
+
+### Tez
+- YouTube aur SoundCloud wala engine (NewPipe Extractor) naye version 0.27.2 par.
+
+### Safe
+- Koi nayi permission nahi. Chhupaye hue naam sirf aapke phone par, aur aapki banayi backup file mein.
+
+**Update:** 1.3 ya usse naye version ke upar seedha install karo, data safe rehta hai.
+
+`SHA-256: b6e4a8204dd0ef04f5c08a01c41bd9c7dc45091337e6c79f8422efaa14d8cb62`
+
 ## Lumen 1.8 · Earphone mein bhi gaana pehchano
 
 **10 Nov 2026 · build 9 · Android 8.0+**
