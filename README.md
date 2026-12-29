@@ -4,9 +4,9 @@
 
 Lumen ek Android music app hai: YouTube Music, JioSaavn aur SoundCloud ek saath search karo, offline download karo, playlist ek code se share karo, aur Studio mein karaoke gaao. **No ads · No account · No tracking.**
 
-## ⬇️ Latest: Lumen 1.9.1
+## ⬇️ Latest: Lumen 1.9.2
 
-**[Lumen-1.9.1.apk download karo](https://github.com/viroaryan/lumen-releases/releases/download/v1.9.1/Lumen-1.9.1.apk)** · 5.0 MB · Android 8.0 ya usse naya
+**[Lumen-1.9.2.apk download karo](https://github.com/viroaryan/lumen-releases/releases/download/v1.9.2/Lumen-1.9.2.apk)** · 5.0 MB · Android 8.0 ya usse naya
 
 Hamesha sabse naya version: [https://github.com/viroaryan/lumen-releases/releases/latest](https://github.com/viroaryan/lumen-releases/releases/latest)
 
@@ -14,7 +14,8 @@ Hamesha sabse naya version: [https://github.com/viroaryan/lumen-releases/release
 
 | Version | Date | Kya khaas hai | Download |
 |---|---|---|---|
-| **1.9.1** (latest) | 29 Dec 2026 | Sahi poster, YouTube Music ka naya engine, atke gaane doosri jagah se | [APK](https://github.com/viroaryan/lumen-releases/releases/download/v1.9.1/Lumen-1.9.1.apk) · [Notes](https://github.com/viroaryan/lumen-releases/releases/tag/v1.9.1) |
+| **1.9.2** (latest) | 29 Dec 2026 | Usi type aur daur ki line-up, bhakti ke baad bhakti, taaza home feed | [APK](https://github.com/viroaryan/lumen-releases/releases/download/v1.9.2/Lumen-1.9.2.apk) · [Notes](https://github.com/viroaryan/lumen-releases/releases/tag/v1.9.2) |
+| 1.9.1 | 29 Dec 2026 | Sahi poster, YouTube Music ka naya engine, atke gaane doosri jagah se | [APK](https://github.com/viroaryan/lumen-releases/releases/download/v1.9.1/Lumen-1.9.1.apk) · [Notes](https://github.com/viroaryan/lumen-releases/releases/tag/v1.9.1) |
 | 1.9 | 28 Dec 2026 | Naya search, agla gaana apne aap, YouTube videos aur channels, equalizer, artist chhupane ka option | [APK](https://github.com/viroaryan/lumen-releases/releases/download/v1.9/Lumen-1.9.apk) · [Notes](https://github.com/viroaryan/lumen-releases/releases/tag/v1.9) |
 | 1.8 | 10 Nov 2026 | Earphone mein bhi gaana pehchano, shabd-dar-shabd lyrics, lipi chuno, theme, fonts, 12 bhashayein | [APK](https://github.com/viroaryan/lumen-releases/releases/download/v1.8/Lumen-1.8.apk) · [Notes](https://github.com/viroaryan/lumen-releases/releases/tag/v1.8) |
 | 1.7 | 10 Nov 2026 | Song finder ke crash aur "Play in Lumen" theek, cover photo theek, naya YouTube engine, music sources ka test | [APK](https://github.com/viroaryan/lumen-releases/releases/download/v1.7/Lumen-1.7.apk) · [Notes](https://github.com/viroaryan/lumen-releases/releases/tag/v1.7) |
